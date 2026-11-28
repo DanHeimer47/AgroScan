@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <a href="inicio.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="cultivos.html">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </a>
+
+            <a href="monitoreo.html">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </a>
+
+            <a href="riego.html">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </a>
+
+            <a href="alertas.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </a>
+
+            <a href="historial.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <div class="page page-historial">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">REGISTROS</span>
+
+                    <h1>Historial</h1>
+
+                    <p>
+                        Consulta todas las lecturas y acciones registradas.
+                    </p>
+
+                </div>
+
+                <button class="outline-button">
+                    <i class="fa-solid fa-download"></i>
+                    Exportar
+                </button>
+
+            </div>
+
+
+            <div class="history-filters">
+
+                <select>
+                    <option>Todos los registros</option>
+                    <option>Riegos</option>
+                    <option>Humedad</option>
+                    <option>Temperatura</option>
+                    <option>Nivel de agua</option>
+                </select>
+
+                <input type="date">
+
+                <input type="date">
+
+            </div>
+
+
+            <div class="panel history-panel">
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Fecha</th>
+                                <th>Hora</th>
+                                <th>Tipo</th>
+                                <th>Humedad</th>
+                                <th>Temperatura</th>
+                                <th>Nivel agua</th>
+                                <th>Riego</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>02/09/2026</td>
+                                <td>10:30</td>
+
+                                <td>
+                                    <span class="history-type sensor">
+                                        Lectura
+                                    </span>
+                                </td>
+
+                                <td>68%</td>
+                                <td>24.8 °C</td>
+                                <td>82%</td>
+
+                                <td>
+                                    <span class="history-type off">
+                                        Apagado
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>02/09/2026</td>
+                                <td>08:30</td>
+
+                                <td>
+                                    <span class="history-type irrigation">
+                                        Riego
+                                    </span>
+                                </td>
+
+                                <td>51%</td>
+                                <td>23.9 °C</td>
+                                <td>89%</td>
+
+                                <td>
+                                    <span class="history-type on">
+                                        Encendido
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>02/09/2026</td>
+                                <td>08:40</td>
+
+                                <td>
+                                    <span class="history-type irrigation">
+                                        Riego
+                                    </span>
+                                </td>
+
+                                <td>68%</td>
+                                <td>24.2 °C</td>
+                                <td>86%</td>
+
+                                <td>
+                                    <span class="history-type off">
+                                        Apagado
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>01/09/2026</td>
+                                <td>18:00</td>
+
+                                <td>
+                                    <span class="history-type sensor">
+                                        Lectura
+                                    </span>
+                                </td>
+
+                                <td>63%</td>
+                                <td>25.1 °C</td>
+                                <td>92%</td>
+
+                                <td>
+                                    <span class="history-type off">
+                                        Apagado
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</section>
+
+</body>
+</html>

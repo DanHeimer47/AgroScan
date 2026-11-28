@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <a href="inicio.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="cultivos.html">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </a>
+
+            <a href="monitoreo.html">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </a>
+
+            <a href="riego.html">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </a>
+
+            <a href="alertas.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </a>
+
+            <a href="historial.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <div class="page page-perfil">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">CUENTA</span>
+
+                    <h1>Perfil y configuración</h1>
+
+                    <p>
+                        Administra tu información y preferencias.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-grid">
+
+                <div class="panel profile-card">
+
+                    <div class="profile-header">
+
+                        <div class="large-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div>
+
+                            <h2>Usuario</h2>
+
+                            <span>
+                                Administrador de AgroScan
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-fields">
+
+                        <div class="profile-field">
+
+                            <label>Nombre completo</label>
+
+                            <input type="text"
+                                   value="Usuario">
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>Correo electrónico</label>
+
+                            <input type="email"
+                                   value="usuario@ejemplo.com">
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>Teléfono</label>
+
+                            <input type="tel"
+                                   value="+52 000 000 0000">
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>Contraseña</label>
+
+                            <input type="password"
+                                   value="********">
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="main-button">
+                        Guardar cambios
+                    </button>
+
+                </div>
+
+
+                <div class="panel settings-card">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">PREFERENCIAS</span>
+                            <h2>Configuración</h2>
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Notificaciones</strong>
+
+                            <span>
+                                Recibir alertas sobre tus cultivos.
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Alertas de humedad</strong>
+
+                            <span>
+                                Avisar cuando el nivel sea bajo.
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Riego automático</strong>
+
+                            <span>
+                                Permitir decisiones automáticas.
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Seguridad</strong>
+
+                            <span>
+                                Cambiar contraseña de acceso.
+                            </span>
+
+                        </div>
+
+                        <button class="small-button">
+                            Administrar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <a href="inicio.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="cultivos.html">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </a>
+
+            <a href="monitoreo.html">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </a>
+
+            <a href="riego.html">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </a>
+
+            <a href="alertas.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </a>
+
+            <a href="historial.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <div class="page page-cultivos">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">GESTIÓN</span>
+
+                    <h1>Mi cultivo</h1>
+
+                    <p>
+                        Administra los cultivos conectados a AgroScan.
+                    </p>
+
+                </div>
+
+                <button class="main-button">
+                    <i class="fa-solid fa-plus"></i>
+                    Agregar cultivo
+                </button>
+
+            </div>
+
+
+            <div class="crop-list">
+
+                <div class="crop-card active-crop">
+
+                    <div class="crop-card-top">
+
+                        <div class="crop-symbol">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+
+                        <span class="status normal">
+                            <i class="fa-solid fa-circle"></i>
+                            Activo
+                        </span>
+
+                    </div>
+
+                    <h2>Tomate</h2>
+
+                    <span class="crop-location">
+                        Parcela principal
+                    </span>
+
+                    <div class="crop-card-info">
+
+                        <div>
+                            <span>Humedad</span>
+                            <strong>68%</strong>
+                        </div>
+
+                        <div>
+                            <span>Temperatura</span>
+                            <strong>24.8 °C</strong>
+                        </div>
+
+                    </div>
+
+                    <a href="monitoreo.html" class="outline-button">
+                        Ver cultivo
+                    </a>
+
+                </div>
+
+
+                <div class="crop-card">
+
+                    <div class="crop-card-top">
+
+                        <div class="crop-symbol">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+
+                        <span class="status normal">
+                            <i class="fa-solid fa-circle"></i>
+                            Activo
+                        </span>
+
+                    </div>
+
+                    <h2>Lechuga</h2>
+
+                    <span class="crop-location">
+                        Parcela secundaria
+                    </span>
+
+                    <div class="crop-card-info">
+
+                        <div>
+                            <span>Humedad</span>
+                            <strong>61%</strong>
+                        </div>
+
+                        <div>
+                            <span>Temperatura</span>
+                            <strong>23.1 °C</strong>
+                        </div>
+
+                    </div>
+
+                    <a href="monitoreo.html" class="outline-button">
+                        Ver cultivo
+                    </a>
+
+                </div>
+
+
+                <div class="add-crop-card">
+
+                    <div>
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+
+                    <h2>Agregar nuevo cultivo</h2>
+
+                    <p>
+                        Registra otro cultivo para comenzar
+                        a monitorearlo.
+                    </p>
+
+                    <button class="outline-button">
+                        Agregar cultivo
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel crop-information">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="section-label">INFORMACIÓN</span>
+                        <h2>Datos del cultivo</h2>
+                    </div>
+
+                </div>
+
+                <div class="information-grid">
+
+                    <div>
+                        <span>Tipo de cultivo</span>
+                        <strong>Hortaliza</strong>
+                    </div>
+
+                    <div>
+                        <span>Fecha de registro</span>
+                        <strong>15 Agosto 2026</strong>
+                    </div>
+
+                    <div>
+                        <span>Área</span>
+                        <strong>120 m²</strong>
+                    </div>
+
+                    <div>
+                        <span>Sistema de riego</span>
+                        <strong>Automático</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</section>
+
+</body>
+</html>

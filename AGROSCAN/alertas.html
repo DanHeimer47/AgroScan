@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <a href="inicio.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="cultivos.html">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </a>
+
+            <a href="monitoreo.html">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </a>
+
+            <a href="riego.html">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </a>
+
+            <a href="alertas.html" class="active">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </a>
+
+            <a href="historial.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <div class="page page-alertas">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">NOTIFICACIONES</span>
+
+                    <h1>Alertas</h1>
+
+                    <p>
+                        Revisa las notificaciones generadas por tus cultivos.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="alert-filters">
+
+                <span class="filter active">
+                    Todas
+                    <span>3</span>
+                </span>
+
+                <span class="filter">
+                    Advertencias
+                    <span>1</span>
+                </span>
+
+                <span class="filter">
+                    Información
+                    <span>1</span>
+                </span>
+
+                <span class="filter">
+                    Éxito
+                    <span>1</span>
+                </span>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="alerts-list">
+
+                    <div class="full-alert warning-alert">
+
+                        <div class="full-alert-icon">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+
+                        <div class="full-alert-content">
+
+                            <div>
+                                <strong>Revisión recomendada</strong>
+                                <span>El nivel del depósito ha disminuido.</span>
+                            </div>
+
+                            <small>Hace 12 min</small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="full-alert info-alert">
+
+                        <div class="full-alert-icon">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+
+                        <div class="full-alert-content">
+
+                            <div>
+                                <strong>Riego automático</strong>
+                                <span>El sistema se encuentra configurado.</span>
+                            </div>
+
+                            <small>Hace 1 hora</small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="full-alert success-alert">
+
+                        <div class="full-alert-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="full-alert-content">
+
+                            <div>
+                                <strong>Cultivo estable</strong>
+                                <span>Las lecturas están dentro del rango.</span>
+                            </div>
+
+                            <small>Hoy · 08:30</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</section>
+
+</body>
+</html>

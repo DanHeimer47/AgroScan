@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+<input type="radio" name="pantalla" id="login" checked>
+<input type="radio" name="pantalla" id="recuperar">
+<input type="radio" name="pantalla" id="inicio">
+<input type="radio" name="pantalla" id="dashboard">
+<input type="radio" name="pantalla" id="cultivos">
+<input type="radio" name="pantalla" id="monitoreo">
+<input type="radio" name="pantalla" id="riego">
+<input type="radio" name="pantalla" id="alertas">
+<input type="radio" name="pantalla" id="historial">
+<input type="radio" name="pantalla" id="perfil">
+
+
+
+    <!--LOGIN-->
+
+
+<section class="login-screen">
+
+    <div class="login-container">
+
+        <div class="login-brand">
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+            <p>
+                Precision Agricultural Technology
+            </p>
+        </div>
+
+        <div class="login-card">
+
+            <h1>Bienvenido</h1>
+
+           
+
+            <form id="form-login">
+
+                <div class="input-group">
+
+                    <label>Usuario</label>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-user"></i>
+                        <input id="usuario" type="text"
+                               placeholder="Ingresa tu usuario" required>
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Contraseña</label>
+
+                    <div class="input-field">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input id="password" type="password"
+                               placeholder="Ingresa tu contraseña" required>
+
+                        <i class="fa-regular fa-eye password-eye"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="login-options">
+
+                    <label class="remember">
+                        <input type="checkbox">
+                        Recordarme
+                    </label>
+
+                    <label for="recuperar" class="forgot">
+                        ¿Olvidaste tu contraseña?
+                    </label>
+
+                </div>
+
+
+                <button type="submit" class="main-button login-button">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="login-footer">
+            © 2026 AgroScan · Precision Agricultural Technology
+        </div>
+
+    </div>
+
+</section>
+
+
+
+     <!--RECUPERAR CONTRASEÑA>
+
+
+<section class="recovery-screen">
+
+    <div class="recovery-card">
+
+        <div class="recovery-icon">
+            <i class="fa-solid fa-key"></i>
+        </div>
+
+        <h1>Recuperar contraseña</h1>
+
+        <p>
+            Ingresa el correo electrónico asociado a tu cuenta
+            y te enviaremos las instrucciones para recuperar
+            el acceso.
+        </p>
+
+        <div class="input-group">
+
+            <label>Correo electrónico</label>
+
+            <div class="input-field">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input type="email"
+                       placeholder="correo@ejemplo.com">
+
+            </div>
+
+        </div>
+
+        <label for="login" class="main-button">
+            Enviar instrucciones
+        </label>
+
+        <label for="login" class="back-login">
+            <i class="fa-solid fa-arrow-left"></i>
+            Regresar al inicio de sesión
+        </label>
+
+    </div>
+
+</section>
+
+
+
+     <!-  APLICACIÓN-->
+
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <label for="inicio">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </label>
+
+            <label for="dashboard">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </label>
+
+            <label for="cultivos">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </label>
+
+            <label for="monitoreo">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </label>
+
+            <label for="riego">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </label>
+
+            <label for="alertas">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </label>
+
+            <label for="historial">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </label>
+
+            <label for="perfil">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </label>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <label for="login">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </label>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <label for="menu-toggle" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <div class="topbar-title">
+                <span>AgroScan</span>
+                <strong>Gestión inteligente de cultivos</strong>
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <label for="alertas" class="notification">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span>3</span>
+
+                </label>
+
+                <label for="perfil" class="top-user">
+
+                    <div class="top-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <strong>Usuario</strong>
+                        <small>Administrador</small>
+                    </div>
+
+                </label>
+
+            </div>
+
+        </header>
+
+
+
+       
+             <!-- INICIO--> 
+     
+
+        <div class="page page-inicio">
+
+            <div class="page-heading">
+
+                <div>
+                    <span class="eyebrow">RESUMEN GENERAL</span>
+
+                    <h1>Buenas Tardes, DIANA </h1>
+
+                    <p>
+                        Este es el estado actual de tus cultivos.
+                    </p>
+                </div>
+
+                <div class="date-box">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span>02 Septiembre 2026</span>
+                </div>
+
+            </div>
+
+
+            <!-- RESUMEN -->
+
+            <div class="summary-grid">
+
+                <div class="summary-card moisture">
+
+                    <div class="summary-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+
+                    <div>
+
+                        <span>Humedad del suelo</span>
+
+                        <strong id="val-humedad">68%</strong>
+
+                        <small>Dentro del rango adecuado</small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card temperature">
+
+                    <div class="summary-icon">
+                        <i class="fa-solid fa-temperature-half"></i>
+                    </div>
+
+                    <div>
+
+                        <span>Temperatura</span>
+
+                        <strong id="val-temp">24.8 °C</strong>
+
+                        <small>Condición estable</small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card water">
+
+                    <div class="summary-icon">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+
+                    <div>
+
+                        <span>Nivel de agua</span>
+
+                        <strong id="val-nivel-agua">82%</strong>
+
+                        <small>Depósito disponible</small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card pump">
+
+                    <div class="summary-icon">
+                        <i class="fa-solid fa-power-off"></i>
+                    </div>
+
+                    <div>
+
+                        <span>Estado del riego</span>
+
+                        <strong>Apagado</strong>
+
+                        <small>Sin riego activo</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="content-grid">
+
+                <!-- ESTADO DEL CULTIVO -->
+
+                <div class="panel crop-status">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">CULTIVO PRINCIPAL</span>
+                            <h2>Tomate</h2>
+                        </div>
+
+                        <span class="status normal">
+                            <i class="fa-solid fa-circle"></i>
+                            Normal
+                        </span>
+
+                    </div>
+
+
+                    <div class="crop-progress">
+
+                        <div class="progress-info">
+
+                            <span>Humedad actual</span>
+
+                            <strong>68%</strong>
+
+                        </div>
+
+                        <div class="progress">
+                            <div style="width:68%"></div>
+                        </div>
+
+                        <div class="progress-range">
+                            <span>Seco</span>
+                            <span>Óptimo</span>
+                            <span>Exceso</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="crop-details">
+
+                        <div>
+                            <span>Última lectura</span>
+                            <strong>Hace 2 minutos</strong>
+                        </div>
+
+                        <div>
+                            <span>Último riego</span>
+                            <strong>Hoy · 08:30</strong>
+                        </div>
+
+                        <div>
+                            <span>Próximo riego</span>
+                            <strong>Automático</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ALERTAS -->
+
+                <div class="panel important-alerts">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">ATENCIÓN</span>
+                            <h2>Alertas recientes</h2>
+                        </div>
+
+                        <label for="alertas" class="view-all">
+                            Ver todas
+                        </label>
+
+                    </div>
+
+
+                    <div class="alert-item warning">
+
+                        <div class="alert-icon">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+
+                        <div>
+                            <strong>Revisión recomendada</strong>
+                            <span>El nivel del depósito ha disminuido.</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="alert-item info">
+
+                        <div class="alert-icon">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+
+                        <div>
+                            <strong>Riego automático</strong>
+                            <span>El sistema se encuentra configurado.</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="alert-item success">
+
+                        <div class="alert-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div>
+                            <strong>Cultivo estable</strong>
+                            <span>Las lecturas están dentro del rango.</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DASHBOARD -->
+
+        <div class="page page-dashboard">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">ANÁLISIS</span>
+
+                    <h1>Dashboard</h1>
+
+                    <p>
+                        Consulta el comportamiento de tus cultivos.
+                    </p>
+
+                </div>
+
+                <select id="filtro-periodo" class="period-select">
+                    <option value="semana" selected>Esta semana</option>
+                    <option value="mes">Este mes</option>
+                    <option value="ano">Este año</option>
+                </select>
+
+            </div>
+
+
+            <div class="dashboard-cards">
+
+                <div class="metric-card">
+
+                    <span>Humedad promedio</span>
+
+                    <strong id="val-humedad">64%</strong>
+
+                    <small id="texto-variacion" class="positive">
+                       <i class="fa-solid fa-arrow-up"></i>
+                             4.8% respecto al periodo anterior
+                    </small>
+
+                </div>
+
+
+                <div class="metric-card">
+
+                    <span>Riegos realizados</span>
+
+                    <strong id="val-riegos">18</strong>
+
+                    <small>
+                        Últimos 7 días
+                    </small>
+
+                </div>
+
+
+                <div class="metric-card">
+
+                    <span>Agua utilizada</span>
+
+                    <strong id="val-agua">126 L</strong>
+
+                    <small>
+                        Consumo estimado
+                    </small>
+
+                </div>
+
+
+                <div class="metric-card">
+
+                    <span>Temperatura promedio</span>
+
+                    <strong id="val-temp">24.6 °C</strong>
+
+                    <small>
+                        Condición estable
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-grid">
+
+                <div class="panel chart-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">HUMEDAD</span>
+                            <h2>Comportamiento de humedad</h2>
+                        </div>
+
+                        <span class="chart-period">
+                            Últimos 7 días
+                        </span>
+
+                    </div>
+
+                    <div class="fake-chart">
+
+                        <div class="chart-lines"></div>
+
+                        <div class="chart-bars">
+
+                            <span style="height:55%"></span>
+                            <span style="height:68%"></span>
+                            <span style="height:48%"></span>
+                            <span style="height:74%"></span>
+                            <span style="height:62%"></span>
+                            <span style="height:82%"></span>
+                            <span style="height:68%"></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="chart-labels">
+
+                        <span>Lun</span>
+                        <span>Mar</span>
+                        <span>Mié</span>
+                        <span>Jue</span>
+                        <span>Vie</span>
+                        <span>Sáb</span>
+                        <span>Dom</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel stats-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">RESUMEN</span>
+                            <h2>Estado anual</h2>
+                        </div>
+
+                    </div>
+
+                    <div class="annual-stat">
+
+                        <div class="stat-circle" id="val-optimas">
+                            86%
+                        </div>
+
+                        <div>
+                            <strong>Condiciones óptimas</strong>
+                            <span>Promedio del año</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-row">
+                        <span>Humedad</span>
+                        <strong id="val-anual-humedad">72%</strong>
+                    </div>
+
+                    <div class="stat-row">
+                        <span>Temperatura</span>
+                        <strong id="val-anual-temp">68%</strong>
+                    </div>
+
+                    <div class="stat-row">
+                        <span>Riego automático</span>
+                        <strong id="val-anual-riego">91%</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!--MI CULTIVO-->
+
+        <div class="page page-cultivos">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">GESTIÓN</span>
+
+                    <h1>Mi cultivo</h1>
+
+                    <p>
+                        Administra los cultivos conectados a AgroScan.
+                    </p>
+
+                </div>
+
+                <button class="main-button">
+                    <i class="fa-solid fa-plus"></i>
+                    Agregar cultivo
+                </button>
+
+            </div>
+
+
+            <div class="crop-list">
+
+                <div class="crop-card active-crop">
+
+                    <div class="crop-card-top">
+
+                        <div class="crop-symbol">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+
+                        <span class="status normal">
+                            <i class="fa-solid fa-circle"></i>
+                            Activo
+                        </span>
+
+                    </div>
+
+                    <h2>Tomate</h2>
+
+                    <span class="crop-location">
+                        Parcela principal
+                    </span>
+
+                    <div class="crop-card-info">
+
+                        <div>
+                            <span>Humedad</span>
+                            <strong>68%</strong>
+                        </div>
+
+                        <div>
+                            <span>Temperatura</span>
+                            <strong>24.8 °C</strong>
+                        </div>
+
+                    </div>
+
+                    <label for="monitoreo" class="outline-button">
+                        Ver cultivo
+                    </label>
+
+                </div>
+
+
+                <div class="crop-card">
+
+                    <div class="crop-card-top">
+
+                        <div class="crop-symbol">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+
+                        <span class="status normal">
+                            <i class="fa-solid fa-circle"></i>
+                            Activo
+                        </span>
+
+                    </div>
+
+                    <h2>Lechuga</h2>
+
+                    <span class="crop-location">
+                        Parcela secundaria
+                    </span>
+
+                    <div class="crop-card-info">
+
+                        <div>
+                            <span>Humedad</span>
+                            <strong>61%</strong>
+                        </div>
+
+                        <div>
+                            <span>Temperatura</span>
+                            <strong>23.1 °C</strong>
+                        </div>
+
+                    </div>
+
+                    <label for="monitoreo" class="outline-button">
+                        Ver cultivo
+                    </label>
+
+                </div>
+
+
+                <div class="add-crop-card">
+
+                    <div>
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+
+                    <h2>Agregar nuevo cultivo</h2>
+
+                    <p>
+                        Registra otro cultivo para comenzar
+                        a monitorearlo.
+                    </p>
+
+                    <button class="outline-button">
+                        Agregar cultivo
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel crop-information">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="section-label">INFORMACIÓN</span>
+                        <h2>Datos del cultivo</h2>
+                    </div>
+
+                </div>
+
+                <div class="information-grid">
+
+                    <div>
+                        <span>Tipo de cultivo</span>
+                        <strong>Hortaliza</strong>
+                    </div>
+
+                    <div>
+                        <span>Fecha de registro</span>
+                        <strong>15 Agosto 2026</strong>
+                    </div>
+
+                    <div>
+                        <span>Área</span>
+                        <strong>120 m²</strong>
+                    </div>
+
+                    <div>
+                        <span>Sistema de riego</span>
+                        <strong>Automático</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!--MONITOREO-->
+
+        <div class="page page-monitoreo">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">SENSORES</span>
+
+                    <h1>Monitoreo</h1>
+
+                    <p>
+                        Lecturas actuales de los sensores del cultivo.
+                    </p>
+
+                </div>
+
+                <span class="connection-status">
+                    <i class="fa-solid fa-circle"></i>
+                    ESP32 conectado
+                </span>
+
+            </div>
+
+
+            <div class="sensor-grid">
+
+                <div class="sensor-card">
+
+                    <div class="sensor-card-header">
+
+                        <div class="sensor-icon moisture-icon">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+
+                        <span class="sensor-live">
+                            En vivo
+                        </span>
+
+                    </div>
+
+                    <span class="sensor-name">
+                        Humedad del suelo
+                    </span>
+
+                    <strong class="sensor-value">
+                        68<span>%</span>
+                    </strong>
+
+                    <div class="sensor-progress">
+                        <div style="width:68%"></div>
+                    </div>
+
+                    <span class="sensor-status">
+                        Condición normal
+                    </span>
+
+                </div>
+
+
+                <div class="sensor-card">
+
+                    <div class="sensor-card-header">
+
+                        <div class="sensor-icon temperature-icon">
+                            <i class="fa-solid fa-temperature-half"></i>
+                        </div>
+
+                        <span class="sensor-live">
+                            En vivo
+                        </span>
+
+                    </div>
+
+                    <span class="sensor-name">
+                        Temperatura
+                    </span>
+
+                    <strong class="sensor-value">
+                        24.8<span> °C</span>
+                    </strong>
+
+                    <div class="sensor-progress">
+                        <div style="width:58%"></div>
+                    </div>
+
+                    <span class="sensor-status">
+                        Condición normal
+                    </span>
+
+                </div>
+
+
+                <div class="sensor-card">
+
+                    <div class="sensor-card-header">
+
+                        <div class="sensor-icon water-icon">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+
+                        <span class="sensor-live">
+                            En vivo
+                        </span>
+
+                    </div>
+
+                    <span class="sensor-name">
+                        Nivel del depósito
+                    </span>
+
+                    <strong class="sensor-value">
+                        82<span>%</span>
+                    </strong>
+
+                    <div class="sensor-progress">
+                        <div style="width:82%"></div>
+                    </div>
+
+                    <span class="sensor-status">
+                        Nivel suficiente
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel crop-condition">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="section-label">DIAGNÓSTICO</span>
+                        <h2>Estado general del cultivo</h2>
+                    </div>
+
+                    <span class="status normal">
+                        <i class="fa-solid fa-circle"></i>
+                        Normal
+                    </span>
+
+                </div>
+
+
+                <div class="condition-content">
+
+                    <div class="condition-score">
+                        <strong id="diag-score">86</strong>
+                        <span>/ 100</span>
+                    </div>
+
+                    <div class="condition-text">
+
+                        <h3 id="diag-estado">Condiciones favorables</h3>
+
+                        <p>
+                            Las lecturas actuales se encuentran dentro
+                            de los parámetros establecidos para el cultivo.
+                            No se requiere una acción inmediata.
+                        </p>
+
+                        <div class="condition-items">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Humedad adecuada
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Temperatura estable
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Agua disponible
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!--CONTROL DE RIEGO-->
+       
+        <div class="page page-riego">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">AUTOMATIZACIÓN</span>
+
+                    <h1>Control de riego</h1>
+
+                    <p>
+                        Administra la bomba y configura el riego de tu cultivo.
+                    </p>
+
+                </div>
+
+                <span class="connection-status">
+                    <i class="fa-solid fa-circle"></i>
+                    Sistema conectado
+                </span>
+
+            </div>
+
+
+            <div class="irrigation-grid">
+
+                <div class="panel pump-control">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">CONTROL MANUAL</span>
+                            <h2>Bomba de agua</h2>
+                        </div>
+
+                        <span class="status off">
+                            Apagada
+                        </span>
+
+                    </div>
+
+
+                    <div class="pump-display">
+
+                        <div class="pump-icon">
+                            <i class="fa-solid fa-power-off"></i>
+                        </div>
+
+                        <strong>OFF</strong>
+
+                        <span>
+                            La bomba está actualmente apagada.
+                        </span>
+
+                    </div>
+
+
+                    <div class="pump-buttons">
+
+                        <button class="pump-on">
+                            <i class="fa-solid fa-power-off"></i>
+                            Encender bomba
+                        </button>
+
+                        <button class="pump-off">
+                            Apagar bomba
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel automatic-irrigation">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">AUTOMATIZACIÓN</span>
+                            <h2>Riego automático</h2>
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <p class="panel-description">
+                        AgroScan puede activar el riego automáticamente
+                        cuando las condiciones del cultivo lo requieran.
+                    </p>
+
+
+                    <div class="auto-settings">
+
+                        <div class="setting-row">
+
+                            <div>
+                                <strong>Humedad mínima</strong>
+                                <span>Activar riego cuando baje de</span>
+                            </div>
+
+                            <strong>45%</strong>
+
+                        </div>
+
+
+                        <div class="setting-row">
+
+                            <div>
+                                <strong>Duración del riego</strong>
+                                <span>Tiempo por ciclo</span>
+                            </div>
+
+                            <strong>10 min</strong>
+
+                        </div>
+
+
+                        <div class="setting-row">
+
+                            <div>
+                                <strong>Modo de funcionamiento</strong>
+                                <span>Basado en sensores</span>
+                            </div>
+
+                            <strong>Automático</strong>
+
+                        </div>
+
+                    </div>
+
+                    <button class="outline-button full">
+                        Configurar automatización
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MODO AUSENCIA -->
+
+            <div class="panel absence-mode">
+
+                <div class="absence-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <div class="absence-info">
+
+                    <span class="section-label">
+                        MODO AUSENCIA
+                    </span>
+
+                    <h2>
+                        ¿Te vas por algunos días?
+                    </h2>
+
+                    <p>
+                        Configura el tiempo durante el cual estarás fuera
+                        para que AgroScan continúe administrando el riego
+                        de acuerdo con las condiciones del cultivo.
+                    </p>
+
+                </div>
+
+                <button class="main-button">
+                    Configurar ausencia
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ALERTAS -->
+
+        <div class="page page-alertas">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">NOTIFICACIONES</span>
+
+                    <h1>Alertas</h1>
+
+                    <p>
+                        Revisa situaciones que requieren atención.
+                    </p>
+
+                </div>
+
+                <button class="outline-button">
+                    Marcar todas como leídas
+                </button>
+
+            </div>
+
+
+            <div class="alert-filters">
+
+                <button class="filter active">
+                    Todas <span>3</span>
+                </button>
+
+                <button class="filter">
+                    Importantes <span>1</span>
+                </button>
+
+                <button class="filter">
+                    Informativas <span>2</span>
+                </button>
+
+            </div>
+
+
+            <div class="alerts-list">
+
+                <div class="full-alert warning-alert">
+
+                    <div class="full-alert-icon">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+
+                    <div class="full-alert-content">
+
+                        <div>
+                            <strong>Nivel de agua en descenso</strong>
+
+                            <span>
+                                El depósito se encuentra al 82%.
+                                Se recomienda revisar el nivel próximamente.
+                            </span>
+                        </div>
+
+                        <small>
+                            Hace 15 minutos
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="full-alert info-alert">
+
+                    <div class="full-alert-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+
+                    <div class="full-alert-content">
+
+                        <div>
+                            <strong>Riego automático configurado</strong>
+
+                            <span>
+                                El sistema está preparado para activar
+                                el riego cuando la humedad sea inferior
+                                al límite establecido.
+                            </span>
+                        </div>
+
+                        <small>
+                            Hace 1 hora
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="full-alert success-alert">
+
+                    <div class="full-alert-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div class="full-alert-content">
+
+                        <div>
+                            <strong>Cultivo en condiciones normales</strong>
+
+                            <span>
+                                Las últimas lecturas se encuentran
+                                dentro de los parámetros establecidos.
+                            </span>
+                        </div>
+
+                        <small>
+                            Hace 2 horas
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- HISTORIAL-->
+
+        <div class="page page-historial">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">REGISTROS</span>
+
+                    <h1>Historial</h1>
+
+                    <p>
+                        Consulta todas las lecturas y acciones registradas.
+                    </p>
+
+                </div>
+
+                <button class="outline-button">
+                    <i class="fa-solid fa-download"></i>
+                    Exportar
+                </button>
+
+            </div>
+
+
+            <div class="history-filters">
+
+                <select>
+                    <option>Todos los registros</option>
+                    <option>Riegos</option>
+                    <option>Humedad</option>
+                    <option>Temperatura</option>
+                    <option>Nivel de agua</option>
+                </select>
+
+                <input type="date">
+
+                <input type="date">
+
+            </div>
+
+
+            <div class="panel history-panel">
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Fecha</th>
+                                <th>Hora</th>
+                                <th>Tipo</th>
+                                <th>Humedad</th>
+                                <th>Temperatura</th>
+                                <th>Nivel agua</th>
+                                <th>Riego</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>02/09/2026</td>
+                                <td>10:30</td>
+
+                                <td>
+                                    <span class="history-type sensor">
+                                        Lectura
+                                    </span>
+                                </td>
+
+                                <td>68%</td>
+                                <td>24.8 °C</td>
+                                <td>82%</td>
+
+                                <td>
+                                    <span class="history-type off">
+                                        Apagado
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>02/09/2026</td>
+                                <td>08:30</td>
+
+                                <td>
+                                    <span class="history-type irrigation">
+                                        Riego
+                                    </span>
+                                </td>
+
+                                <td>51%</td>
+                                <td>23.9 °C</td>
+                                <td>89%</td>
+
+                                <td>
+                                    <span class="history-type on">
+                                        Encendido
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>02/09/2026</td>
+                                <td>08:40</td>
+
+                                <td>
+                                    <span class="history-type irrigation">
+                                        Riego
+                                    </span>
+                                </td>
+
+                                <td>68%</td>
+                                <td>24.2 °C</td>
+                                <td>86%</td>
+
+                                <td>
+                                    <span class="history-type off">
+                                        Apagado
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>01/09/2026</td>
+                                <td>18:00</td>
+
+                                <td>
+                                    <span class="history-type sensor">
+                                        Lectura
+                                    </span>
+                                </td>
+
+                                <td>63%</td>
+                                <td>25.1 °C</td>
+                                <td>92%</td>
+
+                                <td>
+                                    <span class="history-type off">
+                                        Apagado
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PERFIL-->
+
+        <div class="page page-perfil">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">CUENTA</span>
+
+                    <h1>Perfil y configuración</h1>
+
+                    <p>
+                        Administra tu información y preferencias.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-grid">
+
+                <div class="panel profile-card">
+
+                    <div class="profile-header">
+
+                        <div class="large-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div>
+
+                            <h2>Usuario</h2>
+
+                            <span>
+                                Administrador de AgroScan
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-fields">
+
+                        <div class="profile-field">
+
+                            <label>Nombre completo</label>
+
+                            <input type="text"
+                                   value="Usuario">
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>Correo electrónico</label>
+
+                            <input type="email"
+                                   value="usuario@ejemplo.com">
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>Teléfono</label>
+
+                            <input type="tel"
+                                   value="+52 000 000 0000">
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>Contraseña</label>
+
+                            <input type="password"
+                                   value="********">
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="main-button">
+                        Guardar cambios
+                    </button>
+
+                </div>
+
+
+                <div class="panel settings-card">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">PREFERENCIAS</span>
+                            <h2>Configuración</h2>
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Notificaciones</strong>
+
+                            <span>
+                                Recibir alertas sobre tus cultivos.
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Alertas de humedad</strong>
+
+                            <span>
+                                Avisar cuando el nivel sea bajo.
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Riego automático</strong>
+
+                            <span>
+                                Permitir decisiones automáticas.
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <strong>Seguridad</strong>
+
+                            <span>
+                                Cambiar contraseña de acceso.
+                            </span>
+
+                        </div>
+
+                        <button class="small-button">
+                            Administrar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</section>
+<script>
+  async function actualizarDashboard(periodo = 'semana') {
+    try {
+        const respuesta = await fetch(`/api/dashboard?periodo=${periodo}`);
+        const datos = await respuesta.json();
+
+        // 1. Tarjetas Superiores (KPIs)
+        if (document.getElementById('val-humedad')) document.getElementById('val-humedad').textContent = (datos.humedadPromedio || datos.humedad) + '%';
+        if (document.getElementById('val-riegos')) document.getElementById('val-riegos').textContent = datos.riegosRealizados;
+        if (document.getElementById('val-agua')) document.getElementById('val-agua').textContent = datos.aguaUtilizada + ' L';
+        if (document.getElementById('val-temp')) document.getElementById('val-temp').textContent = (datos.temperaturaPromedio || datos.temperatura) + ' °C';
+        if (document.getElementById('val-nivel-agua')) document.getElementById('val-nivel-agua').textContent = (datos.nivelAguaPromedio || datos.nivelAgua) + '%';
+
+        // 2. Panel Estado Anual (lado derecho)
+        if (document.getElementById('val-optimas')) document.getElementById('val-optimas').textContent = (datos.condicionesAnuales || datos.condicionesOptimas) + '%';
+        if (document.getElementById('val-anual-humedad')) document.getElementById('val-anual-humedad').textContent = datos.humedadPromedio + '%';
+        if (document.getElementById('val-anual-temp')) document.getElementById('val-anual-temp').textContent = datos.temperaturaPromedio + ' °C';
+        if (document.getElementById('val-anual-riego')) document.getElementById('val-anual-riego').textContent = (datos.riegoAutomatico || 94) + '%';
+
+        // 3. Gráfica de barras
+        const barras = document.querySelectorAll('.chart-bars span');
+        const valoresSemana = datos.graficaHumedad || [];
+
+        barras.forEach((bar, index) => {
+            if (valoresSemana[index] !== undefined) {
+                bar.style.height = valoresSemana[index] + '%';
+            }
+        });
+        if (document.getElementById('texto-variacion')) {
+            document.getElementById('texto-variacion').textContent = datos.mensajeVariacion;
+        }
+
+    } catch (error) {
+        console.error('Error al actualizar el dashboard:', error);
+    }
+}
+
+// Carga inicial al abrir la página
+document.addEventListener('DOMContentLoaded', () => actualizarDashboard('semana'));
+
+// Escuchar cambios en el selector de período
+document.getElementById('filtro-periodo')?.addEventListener('change', (e) => {
+    actualizarDashboard(e.target.value);
+});
+
+  document.addEventListener('DOMContentLoaded', actualizarDashboard);
+
+  document.getElementById('form-login')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const nombreInput = document.getElementById('usuario')?.value;
+    const passwordInput = document.getElementById('password')?.value;
+
+    try {
+        const respuesta = await fetch('/api/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ nombre: nombreInput, password: passwordInput })
+        });
+
+        const resultado = await respuesta.json();
+
+        if (resultado.success) {
+            // Activa la pantalla principal mediante el radio button de tu plantilla
+            const radioInicio = document.getElementById('inicio');
+            if (radioInicio) radioInicio.checked = true;
+
+            // Carga las métricas del Dashboard desde SQLite
+            actualizarDashboard();
+        } else {
+            alert('Usuario o contraseña incorrectos');
+        }
+    } catch (error) {
+        console.error('Error:', error);
+        alert('Error al conectar con el servidor.');
+    }
+});
+//Monitoreo función
+async function actualizarMonitoreo(params) {
+    try {
+        const respuesta = await fetch('/api/monitoreo');
+        const datos = await respuesta.json();
+
+
+        const tarjetas = document.querySelectorAll('.sensor-card');
+
+        //Tarjeta 1: Humedad
+        tarjetas[0].querySelector('.sensor-value').childNodes[0].textContent = datos.humedad;
+        tarjetas[0].querySelector('.sensor-progress div').style.width = datos.humedad + '%';
+
+        //Tarjeta 2: Temperatura
+        tarjetas[1].querySelector('.sensor-value').childNodes[0].textContent = datos.temperatura;
+
+        //Tarjeta 3: Nivel del déposito
+        tarjetas[2].querySelector('.sensor-value').childNodes[0].textContent = datos.nivelAgua;
+        tarjetas[2].querySelector('.sensor-progress div').style.width = datos.nivelAgua + '%';
+
+        //Estado general del cultivo
+        const hum = Number(datos.humedad);
+        const temp = Number(datos.temperatura);
+        const agua = Number(datos.nivelAgua);
+
+        let score = 86;
+        let estado = "Condiciones favorables";
+
+        if (hum <= 20 || temp >= 40 || agua <= 20) {
+            score = 35;
+            estado = "Riesgo alto en el cultivo";
+        } else if (hum < 40 || temp > 30) {
+            score = 65;
+            estado = "Atención requerida";
+        }
+
+        const scoreElem = document.getElementById('diag-score');
+        const estadoElem = document.getElementById('diag-estado');
+
+        if (scoreElem) scoreElem.textContent = score;
+        if (estadoElem) estadoElem.textContent = estado;
+
+    } catch (error) {
+        console.error('Error al actualizar monitoreo:', error);
+    }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    actualizarMonitoreo();
+    setInterval(actualizarMonitoreo, 10000);
+});
+</script>
+</body>
+</html>

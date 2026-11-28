@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <a href="inicio.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="cultivos.html">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </a>
+
+            <a href="monitoreo.html">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </a>
+
+            <a href="riego.html">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </a>
+
+            <a href="alertas.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </a>
+
+            <a href="historial.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <div class="page page-riego">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">AUTOMATIZACIÓN</span>
+
+                    <h1>Control de riego</h1>
+
+                    <p>
+                        Administra la bomba y configura el riego de tu cultivo.
+                    </p>
+
+                </div>
+
+                <span class="connection-status">
+                    <i class="fa-solid fa-circle"></i>
+                    Sistema conectado
+                </span>
+
+            </div>
+
+
+            <div class="irrigation-grid">
+
+                <div class="panel pump-control">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">CONTROL MANUAL</span>
+                            <h2>Bomba de agua</h2>
+                        </div>
+
+                        <span class="status off">
+                            Apagada
+                        </span>
+
+                    </div>
+
+
+                    <div class="pump-display">
+
+                        <div class="pump-icon">
+                            <i class="fa-solid fa-power-off"></i>
+                        </div>
+
+                        <strong>OFF</strong>
+
+                        <span>
+                            La bomba está actualmente apagada.
+                        </span>
+
+                    </div>
+
+
+                    <div class="pump-buttons">
+
+                        <button class="pump-on">
+                            <i class="fa-solid fa-power-off"></i>
+                            Encender bomba
+                        </button>
+
+                        <button class="pump-off">
+                            Apagar bomba
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel automatic-irrigation">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">AUTOMATIZACIÓN</span>
+                            <h2>Riego automático</h2>
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+
+                    </div>
+
+
+                    <p class="panel-description">
+                        AgroScan puede activar el riego automáticamente
+                        cuando las condiciones del cultivo lo requieran.
+                    </p>
+
+
+                    <div class="auto-settings">
+
+                        <div class="setting-row">
+
+                            <div>
+                                <strong>Humedad mínima</strong>
+                                <span>Activar riego cuando baje de</span>
+                            </div>
+
+                            <strong>45%</strong>
+
+                        </div>
+
+
+                        <div class="setting-row">
+
+                            <div>
+                                <strong>Duración del riego</strong>
+                                <span>Tiempo por ciclo</span>
+                            </div>
+
+                            <strong>10 min</strong>
+
+                        </div>
+
+
+                        <div class="setting-row">
+
+                            <div>
+                                <strong>Modo de funcionamiento</strong>
+                                <span>Basado en sensores</span>
+                            </div>
+
+                            <strong>Automático</strong>
+
+                        </div>
+
+                    </div>
+
+                    <button class="outline-button full">
+                        Configurar automatización
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MODO AUSENCIA -->
+
+            <div class="panel absence-mode">
+
+                <div class="absence-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <div class="absence-info">
+
+                    <span class="section-label">
+                        MODO AUSENCIA
+                    </span>
+
+                    <h2>
+                        ¿Te vas por algunos días?
+                    </h2>
+
+                    <p>
+                        Configura el tiempo durante el cual estarás fuera
+                        para que AgroScan continúe administrando el riego
+                        de acuerdo con las condiciones del cultivo.
+                    </p>
+
+                </div>
+
+                <button class="main-button">
+                    Configurar ausencia
+                </button>
+
+            </div>
+
+        </div>
+    </main>
+
+</section>
+
+</body>
+</html>

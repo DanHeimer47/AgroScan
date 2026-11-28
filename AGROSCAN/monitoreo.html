@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroScan | Precision Agricultural Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="app">
+
+    <!-- MENÚ LATERAL -->
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <img src="imagenes/LOGO.PNG" alt="Logo AgroScan">
+
+        </div>
+
+
+        <div class="user-mini">
+
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>DIANA</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <a href="inicio.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="cultivos.html">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Mi cultivo</span>
+            </a>
+
+            <a href="monitoreo.html">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Monitoreo</span>
+            </a>
+
+            <a href="riego.html">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Control de riego</span>
+            </a>
+
+            <a href="alertas.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Alertas</span>
+
+                <small class="menu-alert">
+                    3
+                </small>
+
+            </a>
+
+            <a href="historial.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Historial</span>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Perfil y configuración</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesión
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <div class="page page-monitoreo">
+
+            <div class="page-heading">
+
+                <div>
+
+                    <span class="eyebrow">SENSORES</span>
+
+                    <h1>Monitoreo</h1>
+
+                    <p>
+                        Lecturas actuales de los sensores del cultivo.
+                    </p>
+
+                </div>
+
+                <span class="connection-status">
+                    <i class="fa-solid fa-circle"></i>
+                    ESP32 conectado
+                </span>
+
+            </div>
+
+
+            <div class="sensor-grid">
+
+                <div class="sensor-card">
+
+                    <div class="sensor-card-header">
+
+                        <div class="sensor-icon moisture-icon">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+
+                        <span class="sensor-live">
+                            En vivo
+                        </span>
+
+                    </div>
+
+                    <span class="sensor-name">
+                        Humedad del suelo
+                    </span>
+
+                    <strong class="sensor-value">
+                        68<span>%</span>
+                    </strong>
+
+                    <div class="sensor-progress">
+                        <div style="width:68%"></div>
+                    </div>
+
+                    <span class="sensor-status">
+                        Condición normal
+                    </span>
+
+                </div>
+
+
+                <div class="sensor-card">
+
+                    <div class="sensor-card-header">
+
+                        <div class="sensor-icon temperature-icon">
+                            <i class="fa-solid fa-temperature-half"></i>
+                        </div>
+
+                        <span class="sensor-live">
+                            En vivo
+                        </span>
+
+                    </div>
+
+                    <span class="sensor-name">
+                        Temperatura
+                    </span>
+
+                    <strong class="sensor-value">
+                        24.8<span> °C</span>
+                    </strong>
+
+                    <div class="sensor-progress">
+                        <div style="width:58%"></div>
+                    </div>
+
+                    <span class="sensor-status">
+                        Condición normal
+                    </span>
+
+                </div>
+
+
+                <div class="sensor-card">
+
+                    <div class="sensor-card-header">
+
+                        <div class="sensor-icon water-icon">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+
+                        <span class="sensor-live">
+                            En vivo
+                        </span>
+
+                    </div>
+
+                    <span class="sensor-name">
+                        Nivel del depósito
+                    </span>
+
+                    <strong class="sensor-value">
+                        82<span>%</span>
+                    </strong>
+
+                    <div class="sensor-progress">
+                        <div style="width:82%"></div>
+                    </div>
+
+                    <span class="sensor-status">
+                        Nivel suficiente
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel crop-condition">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="section-label">DIAGNÓSTICO</span>
+                        <h2>Estado general del cultivo</h2>
+                    </div>
+
+                    <span class="status normal">
+                        <i class="fa-solid fa-circle"></i>
+                        Normal
+                    </span>
+
+                </div>
+
+
+                <div class="condition-content">
+
+                    <div class="condition-score">
+                        <strong>86</strong>
+                        <span>/ 100</span>
+                    </div>
+
+                    <div class="condition-text">
+
+                        <h3>Condiciones favorables</h3>
+
+                        <p>
+                            Las lecturas actuales se encuentran dentro
+                            de los parámetros establecidos para el cultivo.
+                            No se requiere una acción inmediata.
+                        </p>
+
+                        <div class="condition-items">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Humedad adecuada
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Temperatura estable
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Agua disponible
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</section>
+
+</body>
+</html>
